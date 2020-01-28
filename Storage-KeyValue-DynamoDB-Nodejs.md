@@ -45,7 +45,7 @@ You can retrieve a single entry using the `get` method:
 const client = new AWS.DynamoDB.DocumentClient();
 
 const params = {
-    TableName: process.env.StorageConnectionName,
+    TableName: process.env.StorageReferenceName,
     Key: {
         'KeyName': 'value'
     }
@@ -68,7 +68,7 @@ You can retrieve all of the entries from the database using the `scan` method:
 const client = new AWS.DynamoDB.DocumentClient();
 
 const params = {
-    TableName: process.env.StorageConnectionName
+    TableName: process.env.StorageReferenceName
 };
 
 try {
@@ -87,7 +87,7 @@ You can update an existing entry in the database using the `update` method:
 const client = new AWS.DynamoDB.DocumentClient();
 
 const params = {
-    TableName: process.env.StorageConnectionName,
+    TableName: process.env.StorageReferenceName,
     Key: {
         'keyName': 'value'
     },
@@ -112,7 +112,7 @@ You can delete an existing entry in the database using the `delete` method:
 const client = new AWS.DynamoDB.DocumentClient();
 
 const params = {
-    TableName: process.env.StorageConnectionName,
+    TableName: process.env.StorageReferenceName,
     Key: {
         'KeyName': 'value'
     }
