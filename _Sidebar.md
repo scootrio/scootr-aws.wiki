@@ -1,6 +1,7 @@
 - [Home](./Home)
 - Compute
     - [Supported Runtimes](./Compute-SupportedRuntimes)
+    - [Writing Code](./Compute-WritingCode)
 - Storage
     - Key-Value
         - [DynamoDB](./Storage-KeyValue-DynamoDB)
