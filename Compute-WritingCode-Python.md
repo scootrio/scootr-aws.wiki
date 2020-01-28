@@ -14,7 +14,7 @@ def endpoint(event, context):
 
 > **IMPORTANT:** For use with the Scootr AWS driver, you **must** have a method definition called `endpoint` in your code that will serve as the entry point for the HTTP request event.
 
-> **NOTE:** The use of and `stdout` or `stderr` logging inside the handler will log the provided arguments to the lambda functions CloudWatch Log Group.
+> **NOTE:** The use of `stdout` or `stderr` logging inside the handler will log the provided arguments to the lambda functions CloudWatch Log Group.
 
 ## Handling HTTP Events
 [aws-lambda-apigateway]: https://docs.aws.amazon.com/lambda/latest/dg/with-on-demand-https.html
