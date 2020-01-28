@@ -12,8 +12,8 @@ Using Scootr, you can "connect" to resources from a compute instance by using wh
 For example, if I have a reference to a DynamoDB storage instance named `MyStorageRef` in my Scootr configuration, then I can access the name of the table created by the driver using the `MyStorageRef` environment variable. This concept can be applied to all other resources you will have access to via your references in you Scootr application. For runtime-specific examples, see the documentation linked below.
 
 ## Runtime-specific Guides
-[compute-nodejs]: (./Compute-WritingCode-Nodejs)
-[compute-python]: (./Compute-WritingCode-Python)
+[compute-nodejs]: ./Compute-WritingCode-Nodejs
+[compute-python]: ./Compute-WritingCode-Python
 
 Here are some links to additional documentation about how to write your handler code for AWS depending on the runtime you are using:
 
