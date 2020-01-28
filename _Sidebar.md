@@ -2,6 +2,8 @@
 - Compute
     - [Supported Runtimes](./Compute-SupportedRuntimes)
     - [Writing Code](./Compute-WritingCode)
+        - [Node.js](./Compute-WritingCode-Nodejs)
+        - [Python](./Compute-WritingCode-Python)
 - Storage
     - Key-Value
         - [DynamoDB](./Storage-KeyValue-DynamoDB)
