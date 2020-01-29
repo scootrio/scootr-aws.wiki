@@ -1,7 +1,7 @@
 # Writing Code for the Node.js Runtime
 [aws-lambda-nodejs]: https://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-handler.html
 
-The Scootr AWS Driver uses AWS Lambda to deploy compute resources to the cloud. As such, the code you write will need to conform to the [API specified by the AWS Lambda services][aws-lambda-nodejs]. Genearlly speaking, how you write your handler will depend on the event triggering your handler and on any resource references you may be using. However, most handlers written in Node.js will adhere to the following format:
+The Scootr AWS Driver uses AWS Lambda to deploy compute resources to the cloud. As such, the code you write will need to conform to the [API specified by the AWS Lambda services][aws-lambda-nodejs]. Generally speaking, how you write your handler will depend on the event triggering your handler and on any resource references you may be using. However, most handlers written in Node.js will adhere to the following format:
 
 ```js
 'use strict';

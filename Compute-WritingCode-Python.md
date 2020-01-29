@@ -1,7 +1,7 @@
 # Writing Code for the Python Runtime
 [aws-lambda-python]: https://docs.aws.amazon.com/lambda/latest/dg/python-programming-model.html
 
-The Scootr AWS Driver uses AWS Lambda to deploy compute resources to the cloud. As such, the code you write will need to conform to the [API specified by the AWS Lambda services][aws-lambda-python]. Genearlly speaking, how you write your handler will depend on the event triggering your handler and on any resource references you may be using. However, most handlers written in Python will adhere to the following format (assuming Python 3):
+The Scootr AWS Driver uses AWS Lambda to deploy compute resources to the cloud. As such, the code you write will need to conform to the [API specified by the AWS Lambda services][aws-lambda-python]. Generally speaking, how you write your handler will depend on the event triggering your handler and on any resource references you may be using. However, most handlers written in Python will adhere to the following format (assuming Python 3):
 
 ```python
 def endpoint(event, context):
