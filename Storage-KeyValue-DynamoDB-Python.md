@@ -112,6 +112,8 @@ You can update a single existing item in DynamoDB using the [`update_item` metho
 
 ```python
 id = 1234
+updated_username = "alice121"
+updated_email = "alice.dev@example.com
 
 try:
     # Update the item with the id above using an update expression in DynamoDB.
@@ -121,8 +123,8 @@ try:
         },
         UpdateExpression='set username = :u, email = :e',
         ExpressionAttributeValues={
-            ':u': 'alice121',
-            ':e': 'alice.dev@example.com'
+            ":u": updated_username,
+            ":e": updated_email
         }
     )
     print("Successfully update the item with ID %d" % id)
