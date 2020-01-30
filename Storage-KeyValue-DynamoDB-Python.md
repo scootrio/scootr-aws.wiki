@@ -45,7 +45,7 @@ You can add a new item to DynamoDB using the [`put_item` method][put-item]:
 # Generate a (non-secure) random ID for our new item
 id = floor(random() * 10000)
 
-# Create out item
+# Create the item
 item = {
     "id": id,
     "name": "Alice",
