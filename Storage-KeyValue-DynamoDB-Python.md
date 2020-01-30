@@ -18,7 +18,7 @@ client = boto3.resource('dynamodb')
 table = client.Table(os.getenv('StorageReferenceName'))
 ```
 
-Below are some examples of using the Python SDK to interact with DynamoDB. If you are interested, there is also [a more comprehensive documentation][python sdk] of the API online.
+Below are some examples of using the Python SDK to interact with DynamoDB. If you are interested, there is also [a more comprehensive documentation][python-sdk] of the API online.
 
 An important thing to take note of is that the Boto 3 SDK doesn't provide much documentation on error handling. However, you can catch exceptions of the type `ClientError` that result when a request fails by importing the `botocore.exceptions.ClientError` type:
 
