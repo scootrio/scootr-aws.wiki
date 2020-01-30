@@ -111,15 +111,19 @@ You can update an existing entry in the database using the [`update` method][upd
 ```js
 const client = new AWS.DynamoDB.DocumentClient();
 
+const id = 1234;
+const updatedUsername = 'alice121';
+const updatedEmail = 'alice.dev@example.com';
+
 const params = {
   TableName: process.env.StorageReferenceName,
   Key: {
-    id: 1234
+    id: id
   },
   UpdateExpression: 'set username = :u, email = :e',
   ExpressionAttributeValues: {
-    ':u': 'alice121',
-    ':e': 'alice.dev@example.com'
+    ':u': updatedUsername,
+    ':e': updatedEmail
   }
 };
 
