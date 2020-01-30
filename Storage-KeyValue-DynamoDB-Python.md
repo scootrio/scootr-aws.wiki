@@ -12,6 +12,7 @@ import boto3
 You can grab an instance of the DynamoDB SDK client using the `resource` method. You can access a specific table by using the `Table` method on the SDK client instance. The table name is provided by the Scootr runtime library in the environment as the name of the reference connection our compute instance to the storage instance. In the example below, we are assuming we have named our reference `StorageReferenceName`:
 
 ```python
+import boto3
 import os
 
 client = boto3.resource('dynamodb')
