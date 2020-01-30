@@ -97,7 +97,7 @@ You can get all items in the DynamoDB table using the [`scan` method][scan]:
 try:
     # Scan the database to get a list of all items.
     response = table.scan()
-    print(*response.Items, sep="\n")
+    print(*response["Items"], sep="\n")
 except ClientError as e:
     print(e)
 ```
