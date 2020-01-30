@@ -34,7 +34,7 @@ const id = Math.floor(Math.random() * 10000);
 
 // Create the item we will add to the database.
 const item = {
-  id,
+  id: id,
   name: 'Alice',
   username: 'alice',
   email: 'alice@example.com'
