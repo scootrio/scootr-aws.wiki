@@ -1,5 +1,5 @@
 # AWS Driver Supported Runtimes
-Currently the driver supports compute instance code that is written for the following runtimes:
+Currently the driver supports compute resource code that is written for the following runtimes:
 
 | Language | Versions | SDK Documentation |
 |:---|:---|:---|
